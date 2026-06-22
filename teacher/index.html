@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>树德国际部雅思练习平台 - 教师端</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { 50:'#f0fdf4', 100:'#dcfce7', 200:'#bbf7d0', 300:'#86efac', 400:'#4ade80', 500:'#22c55e', 600:'#16a34a', 700:'#15803d', 800:'#166534', 900:'#14532d' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #f8fafc; color: #1e293b; }
+    .smooth { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card { background: white; border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .btn-primary { background: #16a34a; color: white; border-radius: 10px; padding: 10px 24px; font-weight: 600; smooth; border: none; cursor: pointer; font-size: 15px; }
+    .btn-primary:hover { background: #15803d; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(22,163,74,0.3); }
+    .btn-danger { background: #ef4444; color: white; border-radius: 10px; padding: 10px 24px; font-weight: 600; smooth; border: none; cursor: pointer; font-size: 15px; }
+    .btn-danger:hover { background: #dc2626; }
+    .btn-outline { border: 2px solid #16a34a; color: #16a34a; border-radius: 10px; padding: 10px 24px; font-weight: 600; smooth; background: white; cursor: pointer; font-size: 15px; }
+    .btn-outline:hover { background: #f0fdf4; }
+    .input-field { width: 100%; padding: 12px 16px; border: 2px solid #e2e8f0; border-radius: 10px; font-size: 15px; smooth; }
+    .input-field:focus { outline: none; border-color: #16a34a; box-shadow: 0 0 0 3px rgba(22,163,74,0.1); }
+    .table-th { padding: 12px 16px; text-align: left; font-weight: 600; color: #64748b; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .table-td { padding: 14px 16px; border-top: 1px solid #f1f5f9; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    .fade-in { animation: fadeIn 0.4s ease; }
+    @keyframes fadeIn { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform: translateY(0); } }
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; z-index: 1000; smooth; }
+    .modal-content { background: white; border-radius: 20px; padding: 32px; max-width: 560px; width: 90%; max-height: 85vh; overflow-y: auto; smooth; }
+  </style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/data.js?v=20240622"></script>
+<script src="app.js?v=20240622"></script>
+</body>
+</html>
